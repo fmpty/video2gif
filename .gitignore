@@ -9,3 +9,4 @@ video2gif-macos
 Thumbs.db
 .vscode/
 !/.vscode/settings.json
+!/.github/
