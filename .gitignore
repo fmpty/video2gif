@@ -1,0 +1,11 @@
+build/
+video2gif.exe
+video2gif
+video2gif-linux
+video2gif-macos
+*.gif
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+!/.vscode/settings.json
